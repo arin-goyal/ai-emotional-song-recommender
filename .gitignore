@@ -1,0 +1,8 @@
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+backend/embeddings.npy
+backend/songs_index.faiss
+embeddings.npy
+songs_index.faiss
