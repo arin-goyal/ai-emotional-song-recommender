@@ -77,27 +77,20 @@ User Input
 
 ## Evaluation (Baseline)
 
-Manual test queries used:
-- "I feel heartbroken and lonely"
-- "I want to prove everyone wrong"
-- "I miss someone I loved"
-- "I feel unstoppable"
-
-Results:
-| Query | Top Result | Manual Rating (1–5) |
-|-------|------------|--------------------|-------|
-| I feel heartbroken and lonely | Alone (Ariana Grande Demo) | 2 |
-| I want to prove everyone wrong | Speed of Sound (Coldplay) | 4 |
-| I miss my friend deeply | Sunburn (Ed Sheeran) | 3 |
-| I feel unstoppable and confident | Salem’s Interlude (khalid) | 3 |
-| I feel betrayed by my friends | I’ll See You Soon (Coldplay) | 3 |
+| Query                               | Top Result                         | Manual Rating (1–5) |
+|--------------------------------------|------------------------------------|---------------------|
+| I feel heartbroken and lonely        | Alone (Ariana Grande Demo)         | 2                   |
+| I want to prove everyone wrong       | Speed of Sound (Coldplay)          | 4                   |
+| I miss my friend deeply              | Sunburn (Ed Sheeran)               | 3                   |
+| I feel unstoppable and confident     | Salem’s Interlude (Khalid)         | 3                   |
+| I feel betrayed by my friends        | I’ll See You Soon (Coldplay)       | 3                   |
 
 ### Observations
 
-- Cosine similarity captures general emotional direction.
-- Long lyrics dilute specific emotional focus.
-- Some recommendations are semantically related but not contextually strong.
-- Dataset noise impacts ranking quality.
+- Average baseline rating: ~3/5
+- Semantic similarity works but lacks structured emotional awareness.
+- Long lyric embeddings dilute emotional focus.
+- Dataset noise affects recommendation quality.
 
 ---
 
